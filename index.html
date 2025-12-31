@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee Shop - Moments Brewed with Care</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #000;
+            color: #fff;
+        }
+
+        /* Navigation Bar */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 50px;
+            background-color: #1a1a1a;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo img {
+            height: 50px;
+            width: auto;
+        }
+
+        .nav-right {
+            display: flex;
+            align-items: center;
+            gap: 40px;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+
+        .nav-menu li {
+            cursor: pointer;
+            font-size: 14px;
+            color: #999;
+            transition: color 0.3s;
+        }
+
+        .nav-menu li:hover {
+            color: #fff;
+        }
+
+        .nav-icons {
+            display: flex;
+            gap: 20px;
+            align-items: center;
+        }
+
+        .nav-icon {
+            cursor: pointer;
+            color: #999;
+            font-size: 20px;
+            transition: color 0.3s;
+        }
+
+        .nav-icon:hover {
+            color: #fff;
+        }
+
+        /* Hero Section */
+        .hero {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            padding: 80px 50px;
+            background-color: #000;
+            gap: 50px;
+        }
+
+        .hero-content {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding-left: 50px;
+        }
+
+        .hero-subtitle {
+            color: #999;
+            font-size: 14px;
+            margin-bottom: 20px;
+            letter-spacing: 2px;
+        }
+
+        .hero-title {
+            font-size: 48px;
+            font-weight: bold;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+
+        .hero-description {
+            color: #999;
+            font-size: 16px;
+            line-height: 1.6;
+            margin-bottom: 30px;
+        }
+
+        .hero-button {
+            display: inline-block;
+            padding: 15px 30px;
+            background-color: transparent;
+            border: 2px solid #fff;
+            color: #fff;
+            text-decoration: none;
+            cursor: pointer;
+            transition: all 0.3s;
+            width: fit-content;
+            font-size: 14px;
+        }
+
+        .hero-button:hover {
+            background-color: #fff;
+            color: #000;
+        }
+
+        .hero-image {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .hero-image img {
+            width: 100%;
+            height: auto;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        /* Gallery Section */
+        .gallery {
+            padding: 50px;
+            background-color: #000;
+        }
+
+        .gallery-image {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto 30px;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .gallery-image img {
+            width: 100%;
+            height: auto;
+            object-fit: cover;
+        }
+
+        .gallery-text {
+            text-align: center;
+            font-size: 24px;
+            color: #fff;
+            margin-top: 30px;
+            font-style: italic;
+        }
+
+        /* Products Section */
+        .products {
+            padding: 50px;
+            background-color: #000;
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .product-card {
+            background-color: #1a1a1a;
+            border-radius: 10px;
+            overflow: hidden;
+            cursor: pointer;
+            transition: transform 0.3s;
+        }
+
+        .product-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .product-image {
+            width: 100%;
+            height: 250px;
+            overflow: hidden;
+            background-color: #fff;
+        }
+
+        .product-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .product-info {
+            padding: 20px;
+            text-align: center;
+        }
+
+        .product-name-en {
+            font-size: 14px;
+            font-weight: bold;
+            color: #fff;
+            margin-bottom: 5px;
+        }
+
+        .product-name-zh {
+            font-size: 12px;
+            color: #999;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">
+            <img src="images/image 1.png" alt="Coffee Logo">
+        </div>
+        <div class="nav-right">
+            <ul class="nav-menu">
+                <li>HOME</li>
+                <li>MENU</li>
+                <li>STORIES</li>
+                <li>APP</li>
+                <li>FRANCHISE</li>
+                <li>CONTACT</li>
+            </ul>
+            <div class="nav-icons">
+                <span class="nav-icon">🛒</span>
+                <span class="nav-icon">🔍</span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <p class="hero-subtitle">Online services</p>
+            <h1 class="hero-title">Moments Brewed with Care</h1>
+            <p class="hero-description">
+                Discover the essence of handcrafted coffee where every bean tells a story of passion, patience, and precision.
+            </p>
+            <a href="#" class="hero-button">Explore our online service →</a>
+        </div>
+        <div class="hero-image">
+            <img src="images/coffee_beans.png" alt="Coffee Beans">
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery">
+        <div class="gallery-image">
+            <img src="images/coffee_shop_interior.png" alt="Coffee Shop Interior">
+        </div>
+        <p class="gallery-text">Every cup tells a story.</p>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products">
+        <div class="products-grid">
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="images/caramel.jpeg" alt="Sea Salt Caramel Latte">
+                </div>
+                <div class="product-info">
+                    <p class="product-name-en">SEASALT CARAMEL LATTE</p>
+                    <p class="product-name-zh">黑雪花海鹽焦糖拿鐵</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="images/valentine.jpeg" alt="Valentine's Rose Latte">
+                </div>
+                <div class="product-info">
+                    <p class="product-name-en">VALENTINE'S ROSE LATTE</p>
+                    <p class="product-name-zh">情人玫瑰拿鐵咖啡</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="images/cinnamon.jpeg" alt="Cinnamon Chestnut Latte">
+                </div>
+                <div class="product-info">
+                    <p class="product-name-en">CINNAMON CHESTNUT LATTE</p>
+                    <p class="product-name-zh">肉桂栗子拿鐵咖啡</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="images/matcha.jpeg" alt="Shizuoka Matcha Latte">
+                </div>
+                <div class="product-info">
+                    <p class="product-name-en">SHIZUOKA MATCHA LATTE</p>
+                    <p class="product-name-zh">日本靜岡抹茶拿鐵</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="images/hojicha.jpeg" alt="Roasted Green Tea Latte">
+                </div>
+                <div class="product-info">
+                    <p class="product-name-en">ROASTED GREEN TEA LATTE</p>
+                    <p class="product-name-zh">日本丸山靜岡焙茶拿鐵</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="images/black_snow.jpeg" alt="Caramel Vanilla Rooibos Milk Tea">
+                </div>
+                <div class="product-info">
+                    <p class="product-name-en">CARAMEL VANILLA ROOIBOS MILK TEA</p>
+                    <p class="product-name-zh">焦糖香草國寶奶茶</p>
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
